@@ -3,7 +3,7 @@
 ---
 
 Official implementation of **STFL-Net** and the **STFD** dataset from our ICASSP 2023 paper “Learning to Locate the Text Forgery in Smartphone Screenshots”. <br>
-[![github](https://img.shields.io/badge/-Github-black?logo=github)](https://github.com/ZeqinYu/STFL-Net) [![Paper](https://img.shields.io/badge/Paper-PDF-informational)](https://ieeexplore.ieee.org/abstract/document/10095070/) <br> 
+[![Hugging Face](https://img.shields.io/badge/🤗%20Hugging%20Face-Dataset-FFD21E)](https://huggingface.co/datasets/Zegkim/STFD) [![GitHub](https://img.shields.io/badge/GitHub-Code-181717?logo=github&logoColor=white)](https://github.com/ZeqinYu/STFL-Net) [![Paper](https://img.shields.io/badge/Paper-ICASSP%202023-0078D4?logo=readthedocs&logoColor=white)](https://ieeexplore.ieee.org/document/10095070) <br>
 Zeqin Yu, Bin Li, Yuzhen Lin, Jinhua Zeng, Jishen Zeng  
 
 (_In collaboration with **Alibaba Security**_)
