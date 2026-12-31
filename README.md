@@ -102,6 +102,23 @@ STFD/
 ```
 ---
 
+## License and Notice
+
+We welcome researchers to use STFD for non-commercial academic research, subject to the following terms:
+```
+1. Commercial Use: Commercial use requires prior written permission from the authors.
+
+2. Competitions: Use in competitions, challenges, or leaderboard submissions requires prior written permission. Normal academic research, benchmarking, and publications are permitted with proper citation.
+
+3. Redistribution: Redistribution or re-hosting of the original dataset and annotations is prohibited. Any public release of derivative datasets requires prior written permission.
+```
+
+* All images are collected from **real-world scenarios** and have been manually screened to remove sensitive information.
+
+* If you believe that any image may contain unintended information leakage, please notify us so that we can remove it promptly. We kindly ask users **not to redistribute such images**.
+
+* For any concerns, please contact: **Zeqin Yu ([kimjyu@foxmail.com](mailto:kimjyu@foxmail.com))**.
+
 
 ## ✍️ Citation
 ```bibtex
